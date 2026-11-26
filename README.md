@@ -2,6 +2,9 @@
 
 Track new Y Combinator founders from YCDB.io as they announce their startups, enriching profiles with LinkedIn data, funding history, and hiring signals for actionable startup intelligence.
 
+Run it on the Apify Store: https://apify.com/red.cars/yc-new-founders-tracker
+> [ScraperFleet data page](https://scraperfleet.com/actors/yc-new-founders-tracker/)
+
 ## Overview
 
 Monitor the latest Y Combinator batches to discover newly funded founders before they appear in mainstream tech news. YCDB.io aggregates YC company data including batch assignments, founder names, and company descriptions. Within days of demo day, founders update LinkedIn profiles, raise seed rounds, and begin hiring—creating a narrow window of opportunity for investors, recruiters, and partners who move fast. This actor automates batch monitoring and founder enrichment so you never miss a cohort's emerging talent.
@@ -131,4 +134,13 @@ Cost estimation: 10 founders = $0.50, 100 founders = $5.00.
 
 **"Stale batch data"**: YCDB updates weekly but YC demo day data may lag. For the most current founder info, cross-reference with YC's official batch pages at ycombinator.com/companies.
 
-**"Missing valuation estimates"**: Early-stage companies (pre-seed, seed) often don't disclose valuations. The actor estimates based onYC deal terms and comparable rounds when available.
+**"Missing valuation estimates"**: Early-stage companies (pre-seed, seed) often don't disclose valuations. The actor estimates based on YC deal terms and comparable rounds when available.
+
+## Comparison
+
+Compared with general YC listings such as y-combinator-scraper or ycombinator-api-scraper, which return raw YC company rows, YC New Founders Tracker MCP is a founders-first tracker: it filters by batch and sector, enriches each founder with LinkedIn history, funding raised, and hiring signals, and returns CRM-ready JSON. If you only need a bulk list of YC companies, a raw scraper is enough; if you need the founders behind those companies and what they are doing after demo day, this one does that legwork.
+
+## Pair it with
+
+- [[linkedin-company-intelligence-pro]] for company-level data on the businesses these founders are building
+- [[sec-edgar-intelligence-mcp]] to cross-check funding and filing signals for portfolio tracking
